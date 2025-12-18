@@ -1,0 +1,28 @@
+{{> header}}
+
+<div class="auth-container">
+    <h2 style="text-align:center;">Реєстрація</h2>
+
+    {{#error}}
+        <p style="color:red; text-align:center;">{{error}}</p>
+    {{/error}}
+
+    <form action="/register" method="POST">
+        <label>Логін:</label>
+        <input type="text" name="username" value="{{username}}" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" value="{{email}}" required>
+
+        <label>Пароль:</label>
+        <input type="password" name="password" required>
+
+        <button type="submit" class="btn" style="background:#28a745;">Зареєструватися</button>
+    </form>
+
+    <p style="text-align:center; margin-top:15px;">
+        <a href="/login" style="color: #007bff; text-decoration: none;">Вже є акаунт? Увійти</a>
+    </p>
+</div>
+
+{{> footer}}
